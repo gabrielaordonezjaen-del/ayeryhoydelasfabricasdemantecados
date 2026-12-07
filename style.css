@@ -1,0 +1,407 @@
+
+/* ==================================
+   GENERAL PAGE
+================================== */
+
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    margin: 0;
+    padding: 0;
+    min-height: 100%;
+    background: #e8dfd1;
+    font-family: Georgia, "Times New Roman", serif;
+}
+
+/* The complete page */
+
+.website {
+    position: relative;
+
+    width: min(100vw, 57.5dvh);
+    aspect-ratio: 0.575;
+
+    margin: 0 auto;
+    overflow: hidden;
+
+    background: #1e3d31;
+
+    container-type: inline-size;
+}
+
+
+/* ==================================
+   DECORATIVE STAMPS
+================================== */
+
+.background {
+    position: absolute;
+    top: 0;
+    left: 0;
+    
+    width: 100%;
+    height: 100%;
+    position: center;
+    object-fit: fill;
+
+    z-index: 0;
+}
+
+.bow {
+    position: absolute;
+    top: 20%;
+    left: 43%;
+    width: 14%;
+    height: 4%;
+    object-fit: contain;
+    z-index: 2;
+}
+
+/* ==================================
+   MAIN TITLE
+================================== */
+
+.main-title {
+    position: absolute;
+    top: 11%;
+    left: 12%;
+    width: 76%;
+
+    margin: 0;
+
+    color: #2c493c;
+    text-align: center;
+    font-size: 5.5cqw;
+    line-height: 1.15;
+    font-weight: normal;
+
+    z-index: 2;
+}
+
+/* ==================================
+   BOW
+================================== */
+
+.bow {
+    position: absolute;
+    top: 20%;
+    left: 43%;
+    width: 14%;
+    height: 4%;
+
+    object-fit: contain;
+    z-index: 2;
+}
+
+/* ==================================
+   FOUR GREEN BOXES
+================================== */
+
+.box {
+    position: absolute;
+    width: 39%;
+    height: 22%;
+
+    background: #2c493c;
+    color: #ffffff;
+
+    padding: 2.5%;
+    text-align: center;
+    overflow: hidden;
+    z-index: 2;
+}
+
+.box h2 {
+    color: white;
+    font-size: 3.8cqw;
+    margin: 0 0 5%;
+}
+
+.box h3 {
+    color: white;
+}
+
+.box p {
+    color: white;
+    font-size: 2.5cqw;
+    line-height: 1.3;
+    margin: 0;
+}
+
+/* Top left */
+
+.about {
+    top: 25%;
+    left: 10%;
+}
+
+/* Top right */
+
+.gallery {
+    top: 25%;
+    right: 10%;
+}
+
+.intro-text {
+    font-size: 0.5cqw;
+    line-height: 1.3;
+    overflow-y: auto;
+    padding-right: 1%;
+    margin: 0;
+    max-height: 80%;
+}
+
+/* Bottom left */
+
+.social {
+    top: 64%;
+    left: 10%;
+}
+
+.social-links {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1%;
+
+}
+
+.social-links a, 
+.social-links a:visited
+.social-links a:hover,
+.social-links a:active {
+  color: white;
+    text-decoration: underline; 
+}
+
+
+/* ==================================
+   BLOG / LATEST UPDATES
+================================== */
+
+.journey {
+    top: 64%;
+    right: 10%;
+
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+
+    padding: 2.5%;
+    min-width: 0;
+}
+
+.journey h2 {
+    flex-shrink: 0;
+    font-size: 3.8cqw;
+    margin: 0 0 5%;
+}
+
+.blog-updates {
+    display: flex;
+    flex-direction: column;
+    gap: 5%;
+
+    flex: 1;
+    min-height: 0;
+    width: 100%;
+    overflow-y: auto;
+}
+
+.blog-post {
+    width: 100%;
+    min-width: 0;
+    flex-shrink: 0;
+
+    padding: 3%;
+    border-top: 1px solid rgba(255,255,255,0.45);
+
+    text-align: left;
+}
+
+.blog-date {
+    display: block;
+    font-size: 2cqw;
+    line-height: 1.2;
+    margin-bottom: 2%;
+    color: #e4d7b9;
+}
+
+.blog-post h3 {
+    font-size: 2.8cqw;
+    line-height: 1.2;
+    margin: 0 0 3%;
+    overflow-wrap: break-word;
+}
+
+.blog-post p {
+    font-size: 2.3cqw;
+    line-height: 1.3;
+    margin: 0;
+    overflow-wrap: break-word;
+}
+
+
+/* ==================================
+   PHOTO ALBUM
+================================== */
+
+.gallery {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.gallery h2 {
+    margin-bottom: 3%;
+}
+
+
+.gallery-controls {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    margin: 2% 0;
+}
+
+.gallery-controls button {
+    border: none;
+    border-radius: 3px;
+    background: #f2eddf;
+    color: #174b37;
+    padding: 1% 5%;
+    font-size: 3cqw;
+    cursor: pointer;
+}
+
+.gallery-controls button:hover {
+    background: #d8dfd5;
+}
+
+#photo-number {
+    color: white;
+    font-size: 2.5cqw;
+}
+
+
+.photo-container {
+    width: 90%;
+    flex: 1;
+    min-height: 0;
+    margin: 0 auto;
+}
+
+.photo-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.gallery h3 {
+    font-size: 2.8cqw;
+    margin: 1% 0;
+}
+
+.gallery p {
+    font-size: 2.2cqw;
+    line-height: 1.2;
+}
+
+
+/* ==================================
+   CENTRAL FORUM AREA
+================================== */
+
+.forum-area {
+    position: absolute;
+    top: 51%;
+    left: 9%;
+    width: 82%;
+    height: 9%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    z-index: 3;
+}
+
+/* Decorative dots outside the rectangle */
+
+.decorative-dot {
+    width: 10px;
+    height: 10px;
+    flex-shrink: 0;
+
+    background: #52715e;
+    border-radius: 50%;
+}
+
+/* White rectangle with green outline */
+
+.forum-frame {
+    flex: 1;
+    height: 100%;
+    margin: 0 3%;
+    padding: 1%;
+
+    border: 2px solid #52715e;
+    background: #e8f0ebc2;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5%;
+}
+
+.forum-text {
+    color: #31583d;
+    font-size: 2.5cqw;
+    text-align: center;
+    margin: 0;
+}
+
+.forum-button {
+    display: inline-block;
+    background: #31583d;
+    color: white;
+    padding: 2% 5%;
+    text-decoration: none;
+    text-align: center;
+    font-weight: bold;
+    font-size: 2.5cqw;
+    border-radius: 3px;
+}
+
+.forum-button:hover {
+    background: #203d29;
+}
+
+/* ==================================
+   SMALL SCREEN ADJUSTMENTS
+================================== */
+
+@media (max-height: 500px) {
+    .website {
+        width: min(100vw, 57.5dvh);
+    }
+}
+
+
+.forum-page {
+    width: min(900px, 92%);
+    margin: 0 auto;
+    padding: 10px 0 30px;
+}
+
+.comment-form,
+.published-comments {
+    width: 100%;
+    margin: 12px 0;
+    padding: 20px;
+}

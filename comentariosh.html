@@ -1,0 +1,53 @@
+
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comentarios anteriores</title>
+    <link rel="stylesheet" href="comentariosc.css">
+</head>
+
+<body>
+
+<main class="archive-page">
+
+    <!-- Complete background-image tiles are added by JavaScript -->
+    <div class="background-tiles" id="background-tiles" aria-hidden="true"></div>
+
+    <div class="archive-content">
+
+        <a href="forumh.html" class="back-link">
+            ← Volver al foro
+        </a>
+
+        <header class="archive-header">
+            <h1>Comentarios anteriores</h1>
+            <p>Lee las opiniones compartidas por nuestros visitantes.</p>
+            <p class="subtitle">Memorias, pensamientos y experiencias.</p>
+        </header>
+
+        <section class="comments-panel">
+            <h2>Comentarios publicados</h2>
+
+            <p id="archive-message" role="status">
+                Cargando comentarios...
+            </p>
+
+            <div id="comments-list"></div>
+        </section>
+
+        <footer>
+            Ayer y Hoy de la Industria del Mantecado
+        </footer>
+
+    </div>
+
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="comentariosj.js"></script>
+
+</body>
+</html>
